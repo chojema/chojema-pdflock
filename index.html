@@ -31,13 +31,19 @@
         <fieldset>
           <legend data-i18n="openTitle"></legend>
           <p class="hint" data-i18n="openHint"></p>
-          <div class="pw"><input id="openPw" type="password" autocomplete="new-password" data-i18n-ph="openPh" /></div>
+          <div class="pw">
+            <input id="openPw" type="password" autocomplete="new-password" data-i18n-ph="openPh" data-i18n-label="openTitle" />
+            <input id="openConfirm" type="password" autocomplete="new-password" data-i18n-ph="openConfirm" data-i18n-label="openConfirm" />
+          </div>
         </fieldset>
 
         <fieldset>
           <legend data-i18n="permTitle"></legend>
           <p class="hint" data-i18n="permHint"></p>
-          <div class="pw"><input id="permPw" type="password" autocomplete="new-password" data-i18n-ph="permPh" /></div>
+          <div class="pw">
+            <input id="permPw" type="password" autocomplete="new-password" data-i18n-ph="permPh" data-i18n-label="permTitle" />
+            <input id="permConfirm" type="password" autocomplete="new-password" data-i18n-ph="permConfirm" data-i18n-label="permConfirm" />
+          </div>
           <div id="perms" class="perms">
             <label class="row"><span data-i18n="print"></span>
               <select id="print">

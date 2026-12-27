@@ -135,6 +135,8 @@ function readOptions() {
   const openPassword = input("openPw").value;
   const permissionPassword = input("permPw").value;
   if (!file) return showError(t.errNoFile), null;
+  if (openPassword !== input("openConfirm").value) return showError(t.errOpenMismatch), null;
+  if (permissionPassword !== input("permConfirm").value) return showError(t.errPermMismatch), null;
   if (!openPassword && !permissionPassword) return showError(t.errNoPw), null;
   if (openPassword && openPassword === permissionPassword) return showError(t.errSamePw), null;
   showError("");
@@ -206,8 +208,7 @@ $("pick").onclick = async () => {
 input("permPw").oninput = syncPerms;
 input("show").onchange = () => {
   const type = input("show").checked ? "text" : "password";
-  input("openPw").type = type;
-  input("permPw").type = type;
+  document.querySelectorAll<HTMLInputElement>(".pw input").forEach((el) => (el.type = type));
 };
 
 getCurrentWebview().onDragDropEvent((e) => {

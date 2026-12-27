@@ -47,7 +47,7 @@ The app is not code-signed, so you may see a warning the first time you run it.
 ## How to use
 
 1. Drop a PDF file onto the window, or click **Choose file**.
-2. Enter an open password, a permissions password, or both.
+2. Enter an open password, a permissions password, or both. Enter each password again to confirm it.
 3. If you set a permissions password, choose which actions to allow.
 4. In the **Save** section, click **Save** or **Save as**.
    - **Save as** opens a name field on the next line. Edit the name and click **Save**, or use **Choose folder…** to save elsewhere.
